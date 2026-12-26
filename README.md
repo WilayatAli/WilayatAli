@@ -1,4 +1,4 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Wilayat%20Ali&fontSize=48)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=008080&fontColor=ffffff&height=180&section=header&text=Wilayat%20Ali&fontSize=48)
 # Hi, I'm Wilayat Ali 👋
 ### Front-End Web Developer from Skardu, Pakistan
 
