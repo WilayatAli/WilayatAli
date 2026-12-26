@@ -25,7 +25,7 @@ Front-End Web Developer with 4+ years of hands-on experience building responsive
 7. [Explore K2 Pakistan](https://www.explorek2.pk/)
 7. [Concordia Adventure](https://www.concordiaadventure.com/)
 9. [Summit K2 Adventure](https://www.summitk2adventure.com/)
-10.[Beyound Montain Tours](https://www.beyoundmontaintours.com/)
+10. [Beyound Montain Tours](https://www.beyoundmontaintours.com/)
 
 ## 🎓 Education
 BS Computer Science
