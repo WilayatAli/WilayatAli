@@ -9,19 +9,23 @@ Front-End Web Developer with 1.5+ years of hands-on experience building responsi
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-JavaScript and React: basic level.
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ## 💼 Experience
 **Front-End Developer**, Celestials Technologies, Lahore (October 2023 – May 2025)
 
-### 🏔️ Travel & Tourism
-- [Summit K2](https://summitk2.com/)
-- [Summit K2 Adventure](https://www.summitk2adventure.com/)
-- [Concordia Adventure](https://www.concordiaadventure.com/)
-- [Arando Adventure](https://www.arandoadventure.com/)
-- [Askoli Adventure](https://askoliadventure.com/)
-- [Explore K2 Pakistan](https://www.explorek2.pk/)
-- [Welcome Pakistan Trek & Tour](https://welcomepakistantrekandtour.com/)
+## 🚀 Projects I've Worked On
+1. [Summit K2](https://summitk2.com/)
+2. [Mr Ali Enterprise](https://mralienterprise.com/)
+3. [Arando Adventure](https://www.arandoadventure.com/)
+4. [Welcome Pakistan Trek & Tour](https://welcomepakistantrekandtour.com/)
+5. [Askoli Adventure](https://askoliadventure.com/)
+6. [Electronics Repairing Hub](https://www.electronicsrepairinghub.com/)
+7. [Explore K2 Pakistan](https://www.explorek2.pk/)
+7. [Concordia Adventure](https://www.concordiaadventure.com/)
+9. [Summit K2 Adventure](https://www.summitk2adventure.com/)
+10.[Beyound Montain Tours](https://www.beyoundmontaintours.com/)
 
 ## 🎓 Education
 BS Computer Science
