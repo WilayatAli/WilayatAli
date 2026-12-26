@@ -2,7 +2,7 @@
 # Hi, I'm Wilayat Ali 👋
 ### Front-End Web Developer from Skardu, Pakistan
 
-Front-End Web Developer with 1.5+ years of hands-on experience building responsive, user-friendly websites with clean, maintainable interfaces.
+Front-End Web Developer with 4+ years of hands-on experience building responsive, user-friendly websites with clean, maintainable interfaces.
 
 ## 🛠️ Skills & Tools
 ![Skills](https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,materialui,js,react,wordpress,figma,ps,ai,git,github,vscode)
